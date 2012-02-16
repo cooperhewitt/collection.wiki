@@ -16,4 +16,4 @@ Simply append the filename to this URL and you should see the image in your brow
 
 http://data.cooperhewitt.org.s3.amazonaws.com/media/200/1943-51-106.jpg 
 
-**NOTE: As these assets are hosted on our Amazon S3 server, you should be sure to lowercase the filenames when referencing them in your code or browser window. S3 is case sensitive, so all files stored on this server have been lowercased for simplicity.**
+> **NOTE: As these assets are hosted on our Amazon S3 server, you should be sure to lowercase the filenames when referencing them in your code or browser window. S3 is case sensitive, so all files stored on this server have been lowercased for simplicity.**
