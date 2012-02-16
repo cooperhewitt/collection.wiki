@@ -14,4 +14,4 @@ The Datasets
 ============
 [Objects](wiki/Objects)
 
-[Media Assets](wiki/Media)
+[Media](wiki/Media)
