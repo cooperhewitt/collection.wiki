@@ -4,6 +4,6 @@ Each object on our website has a structured permalink made up of the following b
 
 http://collection.cooperhewitt.org/view/objects/asitem/id/
 
-Simply appending the object's "invno" number from the objects.csv file should yield the full permalink to that object's page on the Cooper-Hewitt website as in the example below.
+Simply appending the object's "id" number from the objects.csv file should yield the full permalink to that object's page on the Cooper-Hewitt website as in the example below.
 
 http://collection.cooperhewitt.org/view/objects/asitem/id/6105
