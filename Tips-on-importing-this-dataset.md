@@ -1,0 +1,1 @@
+The dataset provided here are available in CSV format. We used the standard comma as a delimiter and included the column names in the first row. For some reason, importing into Excel ( on a Mac ) via the Import function never seems to work quite right. However, simply double clicking the file, which automatically opens it in Excel works just fine.
