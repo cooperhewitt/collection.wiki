@@ -1,0 +1,1 @@
+The main component to this dataset is the objects.csv file. This file holds over 130K collection objects. 
