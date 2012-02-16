@@ -1,4 +1,8 @@
 Welcome to the collection wiki!
+===============================
+
+FAQs
+====
 
 [Creative Commons Licenisng](wiki/Licensing)
 
