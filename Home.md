@@ -1,3 +1,3 @@
 Welcome to the collection wiki!
 
-[Licensing](Licensing)
+[Creative Commons Licenisng](wiki/Licensing)
