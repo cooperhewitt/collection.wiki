@@ -12,6 +12,8 @@ Each asset listed in the media.csv file is stored as a 200x200 pixel thumbnail o
 
 http://data.cooperhewitt.org.s3.amazonaws.com/media/200
 
-Simply append the filename to this URL and you should see the image in your browser. 
+Simply append the filename to this URL and you should see the image in your browser as shown below:
+
+http://data.cooperhewitt.org.s3.amazonaws.com/media/200/1943-51-106.jpg 
 
 **NOTE: As these assets are hosted on our Amazon S3 server, you should be sure to lowercase the filenames when referencing them in your code or browser window. S3 is case sensitive, so all files stored on this server have been lowercased for simplicity.**
