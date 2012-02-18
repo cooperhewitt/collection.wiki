@@ -1,4 +1,4 @@
-In addition to the raw dataset, we are making available the corresponding media assets in the form of 200x200 pixel thumbnails. Media filenames are stored in the media.csv file which is a flat-file dump of our media table. This table includes the following fields:
+In addition to the raw dataset, we are making available the corresponding media assets in the form of 350x350 pixel thumbnails. Media filenames are stored in the media.csv file which is a flat-file dump of our media table. This table includes the following fields:
 
 * id
 * filename
