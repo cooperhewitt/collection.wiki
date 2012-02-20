@@ -5,7 +5,7 @@ These usage guidelines are based on goodwill, they are not a legal contract but 
 
 The Metadata published by Smithsonian Cooper-Hewitt, National Design Museum is available free of restrictions under the Creative Commons Zero Public Domain Dedication http://creativecommons.org/publicdomain/zero/1.0/
 
-This means that you can use it for any purpose without having to give attribution. However, Smithsonian Cooper-Hewitt, National Design Museum requests that you actively acknowledge and give attribution to Smithsonian Cooper-Hewitt, National Design Museum.
+This means that you can use it for any purpose without having to give attribution. However, Smithsonian Cooper-Hewitt, National Design Museum requests that you actively acknowledge and give attribution to Smithsonian Cooper-Hewitt, National Design Museum. Attribution supports future efforts to release other data.
 
 **Give credit where credit is due.**
 
@@ -19,7 +19,7 @@ If for technical or other reasons you cannot include all the links to all source
 
 **Metadata is dynamic**
 
-When working with Metadata obtained from Smithsonian Cooper-Hewitt, National Design Museum be aware that this Metadata is not static, it changes. Smithsonian Cooper-Hewitt, National Design Museum continuously updates its Metadata in order to correct mistakes and include new and additional information.
+When working with Metadata obtained from Smithsonian Cooper-Hewitt, National Design Museum be aware that this Metadata is not static, it changes. Smithsonian Cooper-Hewitt, National Design Museum continuously updates its Metadata in order to correct mistakes and include new and additional information. Museum collections are under constant study and research and new information is frequently added to objects in the collection.
 
 **Mention your modifications of the Metadata and contribute your modified Metadata back.**
 
@@ -36,3 +36,5 @@ Ensure that your use of the Metadata does not breach any national legislation ba
 **Please note that you use the Metadata at your own risk.**
 
 Smithsonian Cooper-Hewitt, National Design Museum offers the Metadata as-is and makes no representations or warranties of any kind concerning any Metadata published by Smithsonian Cooper-Hewitt, National Design Museum.
+
+(These guidelines are deeply indebted to those of Europeana.)
