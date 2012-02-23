@@ -9,8 +9,8 @@ Each asset listed in the media.csv file is stored as a 350x350 pixel thumbnail o
 
 http://data.cooperhewitt.org.s3.amazonaws.com/media/350
 
-Simply append the filename to this URL and you should see the image in your browser as shown below:
+Simply append the id ( or media_id from objects.csv ) to this URL and you should see the image in your browser as shown below:
 
-http://data.cooperhewitt.org.s3.amazonaws.com/media/350/1943-51-106.jpg 
+http://data.cooperhewitt.org.s3.amazonaws.com/media/350/408.jpg 
 
-> **NOTE: As these assets are hosted on our Amazon S3 server, you should be sure to lowercase the filenames when referencing them in your code or browser window. S3 is case sensitive, so all files stored on this server have been lowercased for simplicity.**
+> **NOTE: Please be aware that all URI's on Amazon S3 are case sensitive. As such, we have chosen to use all lowercase characters for these asset locations.**
